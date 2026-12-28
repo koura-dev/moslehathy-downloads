@@ -16,6 +16,18 @@ APPS = [
         "desc": "للعملاء: اطلب صنايعي، تابع الطلب خطوة بخطوة، وادفع للصنايعي مباشرة.",
         "pkg": "com.koura.moslehathy",
     },
+    {
+        "file": "sportak-captain.apk",
+        "title": "سبورتاك كابتن",
+        "desc": "للكباتن: باقاتك، متدربينك، برامجهم، تأكيد الدفع، ومتابعتهم اليومية في مكان واحد.",
+        "pkg": "com.sportak.captain",
+    },
+    {
+        "file": "sportak-client.apk",
+        "title": "سبورتاك",
+        "desc": "للمتدربين: كابتنك الشخصي، برنامج تمرين وأكل، متابعة قياسات، وشات مباشر.",
+        "pkg": "com.sportak.client",
+    },
 ]
 
 
@@ -55,7 +67,7 @@ html = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>المصلحتي - تحميل التطبيقات</title>
+<title>KOURA - تحميل التطبيقات</title>
 <meta name="description" content="تحميل تطبيق المصلحتي للعملاء وتطبيق المصلحتي للصنايعية.">
 <style>
   :root {{ color-scheme: light; }}
@@ -93,8 +105,8 @@ html = f"""<!doctype html>
 <div class="wrap">
   <header>
     <img src="logo.png" alt="KOURA">
-    <h1>المصلحتي</h1>
-    <p class="sub">تطبيقين منفصلين: واحد للعميل وواحد للصنايعي</p>
+    <h1>تطبيقات KOURA</h1>
+    <p class="sub">نزّل تطبيقات KOURA مباشرة على الموبايل</p>
   </header>
 {chr(10).join(rows)}
   <div class="note">
