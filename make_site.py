@@ -9,24 +9,32 @@ APPS = [
         "title": "المصلحتي - تطبيق الصنايعي",
         "desc": "للفنيين: استقبل طلبات الشغل، وافق أو ارفض، حدّد وقت الوصول، واقفل الطلب لما تخلص.",
         "pkg": "com.koura.moslehathy.technician",
+        "privacy": "https://koura.top/moslehathy/privacy",
+        "terms": "https://koura.top/moslehathy/terms",
     },
     {
         "file": "moslehathy-customer.apk",
         "title": "المصلحتي - تطبيق العميل",
         "desc": "للعملاء: اطلب صنايعي، تابع الطلب خطوة بخطوة، وادفع للصنايعي مباشرة.",
         "pkg": "com.koura.moslehathy",
+        "privacy": "https://koura.top/moslehathy/privacy",
+        "terms": "https://koura.top/moslehathy/terms",
     },
     {
         "file": "sportak-captain.apk",
         "title": "سبورتاك كابتن",
         "desc": "للكباتن: باقاتك، متدربينك، برامجهم، تأكيد الدفع، ومتابعتهم اليومية في مكان واحد.",
         "pkg": "com.sportak.captain",
+        "privacy": "https://sportak-api-kappa.vercel.app/privacy/captain?lang=ar",
+        "terms": "https://sportak-api-kappa.vercel.app/terms/captain?lang=ar",
     },
     {
         "file": "sportak-client.apk",
         "title": "سبورتاك",
         "desc": "للمتدربين: كابتنك الشخصي، برنامج تمرين وأكل، متابعة قياسات، وشات مباشر.",
         "pkg": "com.sportak.client",
+        "privacy": "https://sportak-api-kappa.vercel.app/privacy/client?lang=ar",
+        "terms": "https://sportak-api-kappa.vercel.app/terms/client?lang=ar",
     },
 ]
 
@@ -59,6 +67,7 @@ for app in APPS:
         <dt>الحجم</dt><dd>{human(size)}</dd>
         <dt>SHA-256</dt><dd class="hash" dir="ltr">{digest}</dd>
       </dl>
+      <p class="legal"><a href="{app['privacy']}">سياسة الخصوصية</a> · <a href="{app['terms']}">الشروط والأحكام</a></p>
     </div>"""
     )
 
@@ -68,7 +77,7 @@ html = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KOURA - تحميل التطبيقات</title>
-<meta name="description" content="تحميل تطبيق المصلحتي للعملاء وتطبيق المصلحتي للصنايعية.">
+<meta name="description" content="تحميل تطبيقات المصلحتي وسبورتاك: تطبيق الصنايعي والعميل، وسبورتاك كابتن وسبورتاك للمتدربين.">
 <style>
   :root {{ color-scheme: light; }}
   * {{ box-sizing: border-box; }}
@@ -96,6 +105,8 @@ html = f"""<!doctype html>
   dt {{ color: #5c6b7a; }}
   dd {{ margin: 0; }}
   .hash {{ font-family: ui-monospace, Menlo, monospace; font-size: 11px; word-break: break-all; }}
+  .card p.legal {{ margin: 14px 0 0; font-size: 13px; }}
+  .card p.legal a {{ color: #1f6feb; text-decoration: none; }}
   .note {{ background: #fff8e6; border: 1px solid #f0dca8; border-radius: 12px; padding: 14px 16px; font-size: 14px; }}
   footer {{ text-align: center; margin-top: 30px; font-size: 13px; color: #5c6b7a; }}
   footer a {{ color: #1f6feb; text-decoration: none; }}
@@ -114,7 +125,8 @@ html = f"""<!doctype html>
     اسمح لـ"تثبيت تطبيقات من مصادر غير معروفة" للمتصفح أو لمدير الملفات اللي بتفتح منه.
   </div>
   <footer>
-    <p><a href="https://koura.top/moslehathy/privacy">سياسة الخصوصية</a> · <a href="https://koura.top/moslehathy/terms">الشروط والأحكام</a></p>
+    <p>المصلحتي: <a href="https://koura.top/moslehathy/privacy">سياسة الخصوصية</a> · <a href="https://koura.top/moslehathy/terms">الشروط والأحكام</a></p>
+    <p>سبورتاك: <a href="https://sportak-api-kappa.vercel.app/privacy/client?lang=ar">سياسة الخصوصية</a> · <a href="https://sportak-api-kappa.vercel.app/terms/client?lang=ar">الشروط والأحكام</a></p>
     <p>تم التطوير بواسطة KOURA · <a href="https://koura.top">koura.top</a></p>
   </footer>
 </div>
